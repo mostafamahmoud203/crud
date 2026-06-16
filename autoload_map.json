@@ -1,0 +1,272 @@
+﻿{
+    "voku\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/voku\/portable-ascii\/src\/voku"
+    ],
+    "Wikimedia\\Composer\\Merge\\V2\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/wikimedia\/composer-merge-plugin\/src"
+    ],
+    "Whoops\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/filp\/whoops\/src\/Whoops"
+    ],
+    "TijsVerkoyen\\CssToInlineStyles\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/tijsverkoyen\/css-to-inline-styles\/src"
+    ],
+    "Tests\\": [
+        "F:\\Work\\laragon\\www\\Crud\/tests"
+    ],
+    "Termwind\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/nunomaduro\/termwind\/src"
+    ],
+    "Symfony\\Polyfill\\Uuid\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/polyfill-uuid"
+    ],
+    "Symfony\\Polyfill\\Php86\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/polyfill-php86"
+    ],
+    "Symfony\\Polyfill\\Php85\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/polyfill-php85"
+    ],
+    "Symfony\\Polyfill\\Php84\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/polyfill-php84"
+    ],
+    "Symfony\\Polyfill\\Php83\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/polyfill-php83"
+    ],
+    "Symfony\\Polyfill\\Php80\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/polyfill-php80"
+    ],
+    "Symfony\\Polyfill\\Mbstring\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/polyfill-mbstring"
+    ],
+    "Symfony\\Polyfill\\Intl\\Normalizer\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/polyfill-intl-normalizer"
+    ],
+    "Symfony\\Polyfill\\Intl\\Idn\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/polyfill-intl-idn"
+    ],
+    "Symfony\\Polyfill\\Intl\\Grapheme\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/polyfill-intl-grapheme"
+    ],
+    "Symfony\\Polyfill\\Ctype\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/polyfill-ctype"
+    ],
+    "Symfony\\Contracts\\Translation\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/translation-contracts"
+    ],
+    "Symfony\\Contracts\\Service\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/service-contracts"
+    ],
+    "Symfony\\Contracts\\EventDispatcher\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/event-dispatcher-contracts"
+    ],
+    "Symfony\\Component\\VarDumper\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/var-dumper"
+    ],
+    "Symfony\\Component\\Uid\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/uid"
+    ],
+    "Symfony\\Component\\Translation\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/translation"
+    ],
+    "Symfony\\Component\\String\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/string"
+    ],
+    "Symfony\\Component\\Routing\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/routing"
+    ],
+    "Symfony\\Component\\Process\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/process"
+    ],
+    "Symfony\\Component\\Mime\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/mime"
+    ],
+    "Symfony\\Component\\Mailer\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/mailer"
+    ],
+    "Symfony\\Component\\HttpKernel\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/http-kernel"
+    ],
+    "Symfony\\Component\\HttpFoundation\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/http-foundation"
+    ],
+    "Symfony\\Component\\Finder\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/finder"
+    ],
+    "Symfony\\Component\\EventDispatcher\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/event-dispatcher"
+    ],
+    "Symfony\\Component\\ErrorHandler\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/error-handler"
+    ],
+    "Symfony\\Component\\CssSelector\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/css-selector"
+    ],
+    "Symfony\\Component\\Console\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/console"
+    ],
+    "Symfony\\Component\\Clock\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/symfony\/clock"
+    ],
+    "Ramsey\\Uuid\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/ramsey\/uuid\/src"
+    ],
+    "Ramsey\\Collection\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/ramsey\/collection\/src"
+    ],
+    "Psy\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/psy\/psysh\/src"
+    ],
+    "Psr\\SimpleCache\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/psr\/simple-cache\/src"
+    ],
+    "Psr\\Log\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/psr\/log\/src"
+    ],
+    "Psr\\Http\\Message\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/psr\/http-factory\/src",
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/psr\/http-message\/src"
+    ],
+    "Psr\\Http\\Client\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/psr\/http-client\/src"
+    ],
+    "Psr\\EventDispatcher\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/psr\/event-dispatcher\/src"
+    ],
+    "Psr\\Container\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/psr\/container\/src"
+    ],
+    "Psr\\Clock\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/psr\/clock\/src"
+    ],
+    "PhpParser\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/nikic\/php-parser\/lib\/PhpParser"
+    ],
+    "PhpOption\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/phpoption\/phpoption\/src\/PhpOption"
+    ],
+    "Nwidart\\Modules\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/nwidart\/laravel-modules\/src"
+    ],
+    "NunoMaduro\\Collision\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/nunomaduro\/collision\/src"
+    ],
+    "Nette\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/nette\/schema\/src",
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/nette\/utils\/src"
+    ],
+    "Monolog\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/monolog\/monolog\/src\/Monolog"
+    ],
+    "Mockery\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/mockery\/mockery\/library\/Mockery"
+    ],
+    "League\\Uri\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/league\/uri",
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/league\/uri-interfaces"
+    ],
+    "League\\MimeTypeDetection\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/league\/mime-type-detection\/src"
+    ],
+    "League\\Flysystem\\Local\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/league\/flysystem-local"
+    ],
+    "League\\Flysystem\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/league\/flysystem\/src"
+    ],
+    "League\\Config\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/league\/config\/src"
+    ],
+    "League\\CommonMark\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/league\/commonmark\/src"
+    ],
+    "Laravel\\Tinker\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/laravel\/tinker\/src"
+    ],
+    "Laravel\\SerializableClosure\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/laravel\/serializable-closure\/src"
+    ],
+    "Laravel\\Prompts\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/laravel\/prompts\/src"
+    ],
+    "Laravel\\Pao\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/laravel\/pao\/src"
+    ],
+    "Laravel\\Pail\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/laravel\/pail\/src"
+    ],
+    "Laravel\\AgentDetector\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/laravel\/agent-detector\/src"
+    ],
+    "Illuminate\\Support\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/laravel\/framework\/src\/Illuminate\/Macroable",
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/laravel\/framework\/src\/Illuminate\/Collections",
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/laravel\/framework\/src\/Illuminate\/Conditionable",
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/laravel\/framework\/src\/Illuminate\/Reflection"
+    ],
+    "Illuminate\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/laravel\/framework\/src\/Illuminate"
+    ],
+    "GuzzleHttp\\UriTemplate\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/guzzlehttp\/uri-template\/src"
+    ],
+    "GuzzleHttp\\Psr7\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/guzzlehttp\/psr7\/src"
+    ],
+    "GuzzleHttp\\Promise\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/guzzlehttp\/promises\/src"
+    ],
+    "GuzzleHttp\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/guzzlehttp\/guzzle\/src"
+    ],
+    "GrahamCampbell\\ResultType\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/graham-campbell\/result-type\/src"
+    ],
+    "Fruitcake\\Cors\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/fruitcake\/php-cors\/src"
+    ],
+    "Faker\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/fakerphp\/faker\/src\/Faker"
+    ],
+    "Egulias\\EmailValidator\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/egulias\/email-validator\/src"
+    ],
+    "Dotenv\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/vlucas\/phpdotenv\/src"
+    ],
+    "Doctrine\\Inflector\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/doctrine\/inflector\/src"
+    ],
+    "Doctrine\\Common\\Lexer\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/doctrine\/lexer\/src"
+    ],
+    "Dflydev\\DotAccessData\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/dflydev\/dot-access-data\/src"
+    ],
+    "DeepCopy\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/myclabs\/deep-copy\/src\/DeepCopy"
+    ],
+    "Database\\Seeders\\": [
+        "F:\\Work\\laragon\\www\\Crud\/database\/seeders",
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/laravel\/pint\/database\/seeders"
+    ],
+    "Database\\Factories\\": [
+        "F:\\Work\\laragon\\www\\Crud\/database\/factories",
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/laravel\/pint\/database\/factories"
+    ],
+    "Cron\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/dragonmantank\/cron-expression\/src\/Cron"
+    ],
+    "Carbon\\Doctrine\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/carbonphp\/carbon-doctrine-types\/src\/Carbon\/Doctrine"
+    ],
+    "Carbon\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/nesbot\/carbon\/src\/Carbon"
+    ],
+    "Brick\\Math\\": [
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/brick\/math\/src"
+    ],
+    "App\\": [
+        "F:\\Work\\laragon\\www\\Crud\/app",
+        "F:\\Work\\laragon\\www\\Crud\\vendor\/laravel\/pint\/app"
+    ]
+}
